@@ -1,0 +1,1017 @@
+<!doctype html>
+<!-- Created by: Claude Code | Model: claude-sonnet-5-6 | Date: 2026-12-24 | Unofficial evaluation redesign draft for Beyhan Otomotiv -->
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="author" content="Claude Code (claude-sonnet-5-6), 2026-12-24">
+  <meta name="description" content="Beyhan Otomotiv, Bolu Sanayi Sitesi'nde özel Volkswagen servisi. Resmî olmayan değerlendirme taslağı.">
+  <title>Beyhan Otomotiv | Özel Volkswagen Servisi, Bolu (Taslak)</title>
+  <style>
+    :root {
+      --paper: #f3efe6;
+      --paper-deep: #e9e3d6;
+      --ink: #191c1f;
+      --ink-soft: #4a5055;
+      --night: #15181b;
+      --night-soft: #c9c5bb;
+      --brass: #d9a952;
+      --brass-ink: #74501a;
+      --rule: rgba(25, 28, 31, .18);
+      --rule-night: rgba(243, 239, 230, .2);
+      --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+      --sans: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+      --gutter: clamp(18px, 5vw, 72px);
+      --header: 68px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 400 1rem/1.65 var(--sans);
+      overflow-wrap: break-word;
+    }
+
+    img { display: block; max-width: 100%; }
+    a { color: inherit; }
+    h1, h2, h3, p, figure { margin: 0; }
+
+    h1, h2, h3 {
+      font-family: var(--serif);
+      font-weight: 400;
+      line-height: 1.08;
+      letter-spacing: -.012em;
+      text-wrap: balance;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--brass-ink);
+      outline-offset: 3px;
+    }
+
+    .on-night :focus-visible,
+    .ribbon :focus-visible,
+    .hero :focus-visible {
+      outline-color: var(--brass);
+    }
+
+    section[id], li[id] { scroll-margin-top: calc(var(--header) + 12px); }
+
+    .skip {
+      position: absolute;
+      left: 12px;
+      top: -100px;
+      z-index: 100;
+      padding: 10px 16px;
+      background: var(--brass);
+      color: var(--ink);
+      font-weight: 700;
+    }
+
+    .skip:focus { top: 12px; }
+
+    /* Önizleme şeridi */
+    .ribbon {
+      background: var(--brass);
+      color: var(--ink);
+      padding: 6px var(--gutter);
+      font-size: .76rem;
+      line-height: 1.4;
+      text-align: center;
+    }
+
+    /* Üst menü */
+    .masthead {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: var(--paper);
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .masthead-inner {
+      min-height: var(--header);
+      padding: 8px var(--gutter);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      text-decoration: none;
+      line-height: 1.15;
+      min-width: 0;
+    }
+
+    .brand strong {
+      display: block;
+      font: 700 1.3rem/1.15 var(--serif);
+      letter-spacing: -.01em;
+    }
+
+    .brand span {
+      display: block;
+      font-size: .68rem;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--ink-soft);
+    }
+
+    .nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      gap: clamp(18px, 3vw, 40px);
+    }
+
+    .nav a {
+      display: inline-block;
+      padding: 10px 0;
+      text-decoration: none;
+      font-size: .92rem;
+      font-weight: 600;
+      border-bottom: 2px solid transparent;
+    }
+
+    .nav a:hover { border-bottom-color: var(--brass-ink); }
+
+    .menu-button {
+      display: none;
+      min-height: 44px;
+      padding: 8px 14px;
+      background: transparent;
+      border: 1px solid var(--ink);
+      color: var(--ink);
+      font: 700 .85rem var(--sans);
+      cursor: pointer;
+    }
+
+    /* Kapak */
+    .hero {
+      position: relative;
+      isolation: isolate;
+      display: flex;
+      align-items: flex-end;
+      min-height: clamp(520px, calc(100vh - 250px), 760px);
+      background: var(--night);
+      color: #fff;
+    }
+
+    .hero > img {
+      position: absolute;
+      inset: 0;
+      z-index: -2;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background:
+        linear-gradient(90deg, rgba(10, 12, 14, .9) 0%, rgba(10, 12, 14, .72) 48%, rgba(10, 12, 14, .3) 100%),
+        linear-gradient(0deg, rgba(10, 12, 14, .7), rgba(10, 12, 14, 0) 55%);
+    }
+
+    .hero-copy {
+      width: 100%;
+      max-width: 880px;
+      padding: 56px var(--gutter) 64px;
+    }
+
+    .kicker {
+      font-size: .74rem;
+      font-weight: 700;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+
+    .hero .kicker { color: var(--brass); }
+
+    .hero h1 {
+      margin: 14px 0 18px;
+      font-size: clamp(2.2rem, 6.4vw, 5.6rem);
+      line-height: 1.02;
+    }
+
+    .hero h1 em {
+      color: var(--brass);
+      font-style: italic;
+    }
+
+    .hero-lead {
+      max-width: 34rem;
+      font-size: clamp(.98rem, 1.4vw, 1.15rem);
+      color: #eeebe4;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px 26px;
+      margin-top: 24px;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      min-height: 48px;
+      padding: 12px 22px;
+      background: var(--brass);
+      color: var(--ink);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .button:hover { background: #e8bd6d; }
+
+    .text-link {
+      font-weight: 600;
+      text-underline-offset: 6px;
+    }
+
+    .hero-caption {
+      position: absolute;
+      right: 0;
+      bottom: 0;
+      padding: 5px 12px;
+      background: rgba(10, 12, 14, .85);
+      color: #eeebe4;
+      font-size: .7rem;
+    }
+
+    /* Öne çıkan hizmetler */
+    .highlights {
+      background: var(--night);
+      color: var(--paper);
+      padding: 16px var(--gutter) 20px;
+      border-top: 3px solid var(--brass);
+    }
+
+    .highlights h2 {
+      font: 700 .74rem/1.4 var(--sans);
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--brass);
+      margin-bottom: 10px;
+    }
+
+    .highlights ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      column-gap: 24px;
+    }
+
+    .highlights a {
+      display: flex;
+      gap: 10px;
+      align-items: baseline;
+      height: 100%;
+      padding: 11px 0;
+      border-top: 1px solid var(--rule-night);
+      text-decoration: none;
+      font: 400 1.08rem/1.3 var(--serif);
+    }
+
+    .highlights a span {
+      font: 700 .7rem var(--sans);
+      color: var(--brass);
+    }
+
+    .highlights a:hover { border-top-color: var(--brass); }
+
+    /* Ortak bölüm yapısı */
+    .section { padding: clamp(64px, 9vw, 136px) var(--gutter); }
+
+    .section-head {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 2.2fr) minmax(0, 1.4fr);
+      gap: 24px clamp(20px, 4vw, 64px);
+      align-items: end;
+      padding-bottom: 36px;
+      border-bottom: 2px solid var(--ink);
+    }
+
+    .number {
+      font: italic 400 clamp(3.5rem, 8vw, 7.5rem)/.85 var(--serif);
+      color: var(--brass-ink);
+    }
+
+    .number small {
+      display: block;
+      margin-top: 14px;
+      font: 700 .72rem/1.4 var(--sans);
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--ink-soft);
+    }
+
+    .section h2 { font-size: clamp(2.1rem, 4.6vw, 4rem); }
+    .section-head p { color: var(--ink-soft); }
+
+    .note {
+      display: inline-block;
+      margin-top: 14px;
+      padding: 4px 10px;
+      border: 1px solid currentColor;
+      font-size: .76rem;
+      font-weight: 700;
+    }
+
+    /* Hizmet matrisi */
+    .matrix {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .matrix li.service {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 2.2fr) minmax(0, 1.4fr);
+      gap: 14px clamp(20px, 4vw, 64px);
+      padding: 34px 0;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .index {
+      font: 400 1.5rem/1 var(--serif);
+      color: var(--brass-ink);
+    }
+
+    .service h3 {
+      font-size: clamp(1.6rem, 2.8vw, 2.4rem);
+      margin-bottom: 10px;
+    }
+
+    .service p {
+      max-width: 36rem;
+      color: var(--ink-soft);
+    }
+
+    .scope {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      font-size: .92rem;
+    }
+
+    .scope li {
+      padding: 7px 0;
+      border-bottom: 1px dotted var(--rule);
+    }
+
+    /* Süreç */
+    .process {
+      background: var(--night);
+      color: var(--paper);
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+      gap: clamp(32px, 6vw, 104px);
+      align-items: start;
+    }
+
+    .process figure {
+      position: sticky;
+      top: calc(var(--header) + 32px);
+    }
+
+    .process figure img {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      background: #262b30;
+    }
+
+    figcaption {
+      padding-top: 10px;
+      font-size: .78rem;
+      color: var(--night-soft);
+    }
+
+    .process .kicker { color: var(--brass); }
+    .process h2 { margin: 14px 0 18px; }
+    .process-intro { color: var(--night-soft); }
+    .process .note { color: var(--brass); }
+
+    .steps {
+      list-style: none;
+      margin: 36px 0 0;
+      padding: 0;
+      counter-reset: step;
+    }
+
+    .steps li {
+      counter-increment: step;
+      display: grid;
+      grid-template-columns: 52px minmax(0, 1fr);
+      padding: 22px 0;
+      border-top: 1px solid var(--rule-night);
+    }
+
+    .steps li::before {
+      content: counter(step, decimal-leading-zero);
+      font: italic 1.5rem/1.2 var(--serif);
+      color: var(--brass);
+    }
+
+    .steps h3 { font-size: 1.4rem; margin-bottom: 6px; }
+    .steps p { color: var(--night-soft); }
+
+    /* Sık sorulanlar */
+    .faq {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr);
+      gap: 32px clamp(32px, 6vw, 104px);
+      align-items: start;
+    }
+
+    .faq h2 { margin-top: 20px; }
+
+    .accordion { border-top: 2px solid var(--ink); }
+    .qa { border-bottom: 1px solid var(--rule); }
+    .qa h3 { font-size: 1rem; }
+
+    .qa button {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      width: 100%;
+      padding: 20px 0;
+      background: none;
+      border: 0;
+      color: var(--ink);
+      font: 400 1.2rem/1.35 var(--serif);
+      text-align: left;
+      cursor: pointer;
+    }
+
+    .qa button::after {
+      content: "+";
+      flex: none;
+      font: 300 1.8rem/1 var(--sans);
+      color: var(--brass-ink);
+    }
+
+    .qa button[aria-expanded="true"]::after { content: "−"; }
+
+    .answer {
+      max-width: 40rem;
+      padding: 0 40px 22px 0;
+      color: var(--ink-soft);
+    }
+
+    /* İletişim */
+    .contact {
+      background: var(--paper-deep);
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: 40px clamp(32px, 6vw, 104px);
+    }
+
+    .contact h2 { margin: 20px 0 24px; }
+
+    .address {
+      font: 400 clamp(1.3rem, 2.2vw, 1.8rem)/1.45 var(--serif);
+      font-style: normal;
+    }
+
+    .plate {
+      margin-top: 32px;
+      padding: 24px 0;
+      border-top: 2px solid var(--ink);
+      border-bottom: 2px solid var(--ink);
+      font: 400 clamp(2.4rem, 6vw, 5rem)/1 var(--serif);
+    }
+
+    .plate span {
+      display: block;
+      margin-bottom: 10px;
+      font: 700 .74rem var(--sans);
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--brass-ink);
+    }
+
+    .phone-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding: 22px 0;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .phone-row:first-of-type { border-top: 1px solid var(--rule); }
+
+    .phone {
+      font: 400 clamp(1.7rem, 3.2vw, 2.7rem)/1.2 var(--serif);
+      font-variant-numeric: lining-nums tabular-nums;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .copy {
+      min-height: 44px;
+      padding: 8px 16px;
+      background: transparent;
+      border: 1px solid var(--ink);
+      color: var(--ink);
+      font: 700 .85rem var(--sans);
+      cursor: pointer;
+    }
+
+    .copy:hover { background: var(--ink); color: var(--paper); }
+
+    .contact-help {
+      margin-top: 18px;
+      font-size: .88rem;
+      color: var(--ink-soft);
+    }
+
+    .status {
+      min-height: 1.65em;
+      margin-top: 10px;
+      font-weight: 700;
+      color: var(--brass-ink);
+    }
+
+    /* Alt bilgi */
+    footer {
+      background: var(--night);
+      color: var(--night-soft);
+      padding: 56px var(--gutter) 32px;
+      font-size: .86rem;
+    }
+
+    .footer-name {
+      font: 400 clamp(2.4rem, 8vw, 6.5rem)/1 var(--serif);
+      color: var(--paper);
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--rule-night);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px 48px;
+      padding-top: 28px;
+    }
+
+    .footer-grid strong {
+      display: block;
+      margin-bottom: 6px;
+      color: var(--brass);
+    }
+
+    /* Tablet ve mobil */
+    @media (max-width: 960px) {
+      .section-head { grid-template-columns: minmax(0, 1fr); }
+      .matrix li.service { grid-template-columns: 48px minmax(0, 1fr); }
+      .service .scope { grid-column: 2; }
+      .process,
+      .faq,
+      .contact { grid-template-columns: minmax(0, 1fr); }
+      .process figure { position: static; }
+      .footer-grid { grid-template-columns: minmax(0, 1fr); }
+    }
+
+    @media (max-width: 760px) {
+      :root { --header: 60px; }
+
+      .js .menu-button { display: block; }
+
+      .nav ul {
+        flex-direction: column;
+        gap: 0;
+      }
+
+      .nav a {
+        display: block;
+        padding: 14px 0;
+        border-bottom: 1px solid var(--rule);
+      }
+
+      .js .nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        max-height: calc(100vh - var(--header));
+        overflow-y: auto;
+        padding: 4px var(--gutter) 20px;
+        background: var(--paper);
+        border-bottom: 2px solid var(--ink);
+        box-shadow: 0 18px 30px rgba(0, 0, 0, .2);
+      }
+
+      .js .nav.is-open { display: block; }
+
+      html:not(.js) .masthead { position: static; }
+      html:not(.js) .masthead-inner { flex-wrap: wrap; }
+      html:not(.js) .nav { width: 100%; }
+
+      .hero { min-height: 400px; }
+
+      .hero::after {
+        background: linear-gradient(0deg, rgba(10, 12, 14, .92) 0%, rgba(10, 12, 14, .74) 65%, rgba(10, 12, 14, .5) 100%);
+      }
+
+      .hero-copy { padding-top: 28px; padding-bottom: 38px; }
+      .hero h1 { margin: 8px 0 10px; }
+      .hero-lead { line-height: 1.5; }
+      .actions { margin-top: 16px; }
+
+      .highlights { padding-top: 12px; }
+
+      .highlights ul {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: 16px;
+      }
+
+      .highlights li:last-child { grid-column: 1 / -1; }
+      .highlights a { font-size: 1rem; gap: 8px; }
+    }
+
+    @media (max-width: 420px) {
+      .brand strong { font-size: 1.15rem; }
+      .brand span { font-size: .6rem; }
+      .answer { padding-right: 0; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#icerik">İçeriğe geç</a>
+
+  <aside class="ribbon" aria-label="Önizleme bildirimi">
+    <strong>Resmî site değildir.</strong> Herkese açık bir değerlendirme taslağıdır.
+  </aside>
+
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a class="brand" href="#icerik">
+        <strong>Beyhan Otomotiv</strong>
+        <span>Özel Volkswagen Servisi · Bolu</span>
+      </a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu">Menü</button>
+      <nav class="nav" id="menu" aria-label="Ana menü">
+        <ul>
+          <li><a href="#hizmetler">Hizmetler</a></li>
+          <li><a href="#surec">Onay süreci</a></li>
+          <li><a href="#sorular">Sorular</a></li>
+          <li><a href="#iletisim">İletişim</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="icerik" tabindex="-1">
+    <section class="hero" aria-labelledby="kapak-baslik">
+      <img src="./assets/hero-workshop.png" alt="Liftte koyu gri bir otomobilin durduğu, düzenli bir servis atölyesi" width="1600" height="900" fetchpriority="high">
+      <div class="hero-copy">
+        <p class="kicker">Bolu Sanayi Sitesi · Özel servis</p>
+        <h1 id="kapak-baslik">Volkswagen’iniz için <em>sanayide</em> özel servis.</h1>
+        <p class="hero-lead">Bakımdan arıza tespitine kadar aracınızın ihtiyacını atölyeyle doğrudan konuşun. Yetkili bayi değil, bağımsız bir işletmedir.</p>
+        <div class="actions">
+          <a class="button" href="#iletisim">Telefon ve adres</a>
+          <a class="text-link" href="#hizmetler">Hizmet kapsamı</a>
+        </div>
+      </div>
+      <p class="hero-caption">Temsili atölye görseli</p>
+    </section>
+
+    <section class="highlights on-night" aria-labelledby="one-cikan">
+      <h2 id="one-cikan">Öne Çıkan Hizmetler</h2>
+      <ul>
+        <li><a href="#hizmet-bakim"><span>01</span>Periyodik bakım</a></li>
+        <li><a href="#hizmet-motor"><span>02</span>Motor ve triger</a></li>
+        <li><a href="#hizmet-fren"><span>03</span>Fren ve alt takım</a></li>
+        <li><a href="#hizmet-ariza"><span>04</span>Arıza tespiti</a></li>
+        <li><a href="#hizmet-kis"><span>05</span>Kışlık hazırlık</a></li>
+      </ul>
+    </section>
+
+    <section class="section" id="hizmetler" aria-labelledby="hizmet-baslik">
+      <div class="section-head">
+        <p class="number">01<small>Hizmetler</small></p>
+        <h2 id="hizmet-baslik">Beş başlıkta atölye işleri</h2>
+        <div>
+          <p>Aşağıdaki liste, özel bir Volkswagen servisinden beklenebilecek işleri gösterir. Aracınız için hangisinin yapılabileceğini işletmeye sorun.</p>
+          <p class="note">Örnek kapsam: işletme teyidiyle netleşir</p>
+        </div>
+      </div>
+
+      <ol class="matrix">
+        <li class="service" id="hizmet-bakim">
+          <span class="index" aria-hidden="true">01</span>
+          <div>
+            <h3>Periyodik bakım</h3>
+            <p>Kilometreye ve zamana bağlı bakım kalemleri. Aracın bakım geçmişi elinizdeyse yanınızda getirin.</p>
+          </div>
+          <ul class="scope">
+            <li>Motor yağı ve yağ filtresi</li>
+            <li>Hava, polen ve yakıt filtreleri</li>
+            <li>Sıvı seviyeleri ve genel kontrol</li>
+          </ul>
+        </li>
+        <li class="service" id="hizmet-motor">
+          <span class="index" aria-hidden="true">02</span>
+          <div>
+            <h3>Motor ve triger</h3>
+            <p>Triger düzeni motor tipine göre değişir. Değişim zamanı için aracın motor koduna ve kayıtlarına bakmak gerekir.</p>
+          </div>
+          <ul class="scope">
+            <li>Triger kayışı veya zinciri kontrolü</li>
+            <li>Devirdaim ve gergi parçaları</li>
+            <li>Yağ ve soğutma suyu kaçakları</li>
+          </ul>
+        </li>
+        <li class="service" id="hizmet-fren">
+          <span class="index" aria-hidden="true">03</span>
+          <div>
+            <h3>Fren ve alt takım</h3>
+            <p>Frende ses, direksiyonda titreme ya da tümseklerde vuruntu varsa ne zaman ve hangi hızda olduğunu not edin.</p>
+          </div>
+          <ul class="scope">
+            <li>Balata, disk ve fren hidroliği</li>
+            <li>Amortisör ve salıncak burçları</li>
+            <li>Rotil, rot başı ve aks körüğü</li>
+          </ul>
+        </li>
+        <li class="service" id="hizmet-ariza">
+          <span class="index" aria-hidden="true">04</span>
+          <div>
+            <h3>Arıza tespiti</h3>
+            <p>Gösterge lambası tek başına hangi parçanın bozulduğunu söylemez. Hata kaydı, fiziksel kontrolle birlikte değerlendirilmelidir.</p>
+          </div>
+          <ul class="scope">
+            <li>Elektronik hata kodu okuma</li>
+            <li>Sensör ve kablo tesisatı kontrolü</li>
+            <li>Bulguların size anlatılması</li>
+          </ul>
+        </li>
+        <li class="service" id="hizmet-kis">
+          <span class="index" aria-hidden="true">05</span>
+          <div>
+            <h3>Kışlık hazırlık</h3>
+            <p>Bolu’da soğuk bastırmadan akü, antifriz ve lastik durumuna baktırmak yolda kalma riskini azaltır.</p>
+          </div>
+          <ul class="scope">
+            <li>Akü ve şarj sistemi testi</li>
+            <li>Antifriz koruma derecesi ölçümü</li>
+            <li>Silecek, aydınlatma ve lastik kontrolü</li>
+          </ul>
+        </li>
+      </ol>
+    </section>
+
+    <section class="section process on-night" id="surec" aria-labelledby="surec-baslik">
+      <figure>
+        <img src="./assets/service-diagnostic.png" alt="Eldivenli bir teknisyen, motor bölmesini dijital arıza tespit tabletiyle inceliyor" width="1200" height="900" loading="lazy">
+        <figcaption>Temsili atölye görseli</figcaption>
+      </figure>
+      <div>
+        <p class="kicker">02 · Ön onay akışı</p>
+        <h2 id="surec-baslik">Önce bulgu, sonra onayınız, sonra işlem.</h2>
+        <p class="process-intro">Sürpriz bir faturayla karşılaşmamak için işin hangi sırayla ilerlemesi gerektiğini burada gösteriyoruz.</p>
+        <p class="note">Önerilen akış: işletme teyidiyle netleşir</p>
+        <ol class="steps">
+          <li>
+            <div>
+              <h3>Şikâyeti anlatın</h3>
+              <p>Sesi, uyarı lambasını veya belirtinin ne zaman başladığını kendi cümlelerinizle aktarın.</p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <h3>Kontrol ve tespit</h3>
+              <p>Araç incelenir. Acil olan işlerle bekleyebilecek olanlar ayrı ayrı belirtilir.</p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <h3>İşlemden önce onay</h3>
+              <p>Parça, işçilik ve tahmini süre size bildirilir. Onay vermeden işleme başlanmaz. Ek bir sorun çıkarsa yeniden sorulur.</p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <h3>Teslim</h3>
+              <p>Yapılan işlemler gözden geçirilir. Değişen parçaları görmek istediğinizi baştan söyleyin.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section faq" id="sorular" aria-labelledby="soru-baslik">
+      <div>
+        <p class="number">03<small>Sık sorulanlar</small></p>
+        <h2 id="soru-baslik">Gelmeden önce</h2>
+      </div>
+      <div class="accordion">
+        <div class="qa">
+          <h3><button type="button" id="s1" aria-expanded="true" aria-controls="c1">Beyhan Otomotiv yetkili Volkswagen servisi mi?</button></h3>
+          <div class="answer" id="c1" role="region" aria-labelledby="s1">
+            <p>Hayır. Volkswagen araçlar üzerine çalışan bağımsız bir özel servistir; yetkili bayi değildir.</p>
+          </div>
+        </div>
+        <div class="qa">
+          <h3><button type="button" id="s2" aria-expanded="false" aria-controls="c2">Aracım garantideyse ne yapmalıyım?</button></h3>
+          <div class="answer" id="c2" role="region" aria-labelledby="s2">
+            <p>İşlem yaptırmadan önce garanti belgenizdeki koşulları okuyun. Tereddüt ettiğiniz bir nokta varsa yetkili satıcınıza danışın.</p>
+          </div>
+        </div>
+        <div class="qa">
+          <h3><button type="button" id="s3" aria-expanded="false" aria-controls="c3">Fiyat bilgisi alabilir miyim?</button></h3>
+          <div class="answer" id="c3" role="region" aria-labelledby="s3">
+            <p>Bu taslakta fiyat yer almıyor. Tutar; model, motor tipi, parça seçimi ve arızanın durumuna göre değişir. Güncel bilgiyi işletmeden isteyin.</p>
+          </div>
+        </div>
+        <div class="qa">
+          <h3><button type="button" id="s4" aria-expanded="false" aria-controls="c4">Randevu gerekiyor mu?</button></h3>
+          <div class="answer" id="c4" role="region" aria-labelledby="s4">
+            <p>Randevu düzeni ve çalışma saatleri bu taslak için doğrulanmadı. Yola çıkmadan önce telefonla sorun.</p>
+          </div>
+        </div>
+        <div class="qa">
+          <h3><button type="button" id="s5" aria-expanded="false" aria-controls="c5">Yanımda ne getirmeliyim?</button></h3>
+          <div class="answer" id="c5" role="region" aria-labelledby="s5">
+            <p>Ruhsat, varsa bakım kayıtları ve eski faturalar işe yarar. Şikâyet aralıklı ortaya çıkıyorsa kısa bir video veya ses kaydı da yardımcı olur.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="iletisim" aria-labelledby="iletisim-baslik">
+      <div>
+        <p class="number">04<small>İletişim ve konum</small></p>
+        <h2 id="iletisim-baslik">Bolu Sanayi Sitesi’ndeyiz</h2>
+        <address class="address">
+          <span id="adres">Aşağısoku Mah. Bolu Sanayi Sitesi, 8. Blok No:8, Merkez / Bolu</span>
+        </address>
+        <p class="contact-help"><button class="copy" type="button" data-copy="Aşağısoku Mah. Bolu Sanayi Sitesi, 8. Blok No:8, Merkez / Bolu" data-label="Adres">Adresi kopyala</button></p>
+        <p class="plate"><span>Sanayide arayacağınız yer</span>8. Blok · No:8</p>
+      </div>
+      <div>
+        <div class="phone-row">
+          <a class="phone" href="#iletisim" data-preview-disabled="true" aria-disabled="true">0532 374 01 40</a>
+          <button class="copy" type="button" data-copy="0532 374 01 40" data-label="Telefon numarası" aria-label="0532 374 01 40 numarasını kopyala">Numarayı kopyala</button>
+        </div>
+        <div class="phone-row">
+          <a class="phone" href="#iletisim" data-preview-disabled="true" aria-disabled="true">0544 812 03 66</a>
+          <button class="copy" type="button" data-copy="0544 812 03 66" data-label="Telefon numarası" aria-label="0544 812 03 66 numarasını kopyala">Numarayı kopyala</button>
+        </div>
+        <p class="status" role="status" aria-live="polite"></p>
+        <p class="contact-help">Bu önizlemede numaralara dokunarak arama kapalıdır. Numaralar herkese açık bilgilerden alınmıştır. Bu sayfada form bulunmaz.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="on-night">
+    <p class="footer-name">Beyhan Otomotiv</p>
+    <div class="footer-grid">
+      <p><strong>Önizleme notu</strong>Bu sayfa işletmenin resmî sitesi değildir. Herkese açık bir değerlendirme taslağıdır; içerik işletme teyidine tabidir.</p>
+      <p><strong>Gizlilik</strong>Analitik yok, canlı form yok.</p>
+      <p><strong>Marka bilgisi</strong>Volkswagen adı yalnızca uzmanlık alanını belirtmek için kullanılmıştır ve marka sahibine aittir. İşletme yetkili bayi değildir. Görseller temsilidir.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      "use strict";
+
+      document.documentElement.classList.add("js");
+
+      // Mobil menü
+      var toggle = document.querySelector(".menu-button");
+      var menu = document.getElementById("menu");
+
+      function setMenu(open) {
+        menu.classList.toggle("is-open", open);
+        toggle.setAttribute("aria-expanded", String(open));
+        toggle.textContent = open ? "Kapat" : "Menü";
+      }
+
+      toggle.addEventListener("click", function () {
+        setMenu(toggle.getAttribute("aria-expanded") !== "true");
+      });
+
+      menu.addEventListener("click", function (event) {
+        if (event.target.closest("a")) {
+          setMenu(false);
+        }
+      });
+
+      document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape" && menu.classList.contains("is-open")) {
+          setMenu(false);
+          toggle.focus();
+        }
+      });
+
+      document.addEventListener("click", function (event) {
+        if (!event.target.closest(".masthead")) {
+          setMenu(false);
+        }
+      });
+
+      window.addEventListener("resize", function () {
+        if (window.innerWidth > 760) {
+          setMenu(false);
+        }
+      });
+
+      // Sık sorulanlar
+      document.querySelectorAll(".qa button").forEach(function (button) {
+        var panel = document.getElementById(button.getAttribute("aria-controls"));
+        panel.hidden = button.getAttribute("aria-expanded") !== "true";
+
+        button.addEventListener("click", function () {
+          var open = button.getAttribute("aria-expanded") !== "true";
+          button.setAttribute("aria-expanded", String(open));
+          panel.hidden = !open;
+        });
+      });
+
+      // Kopyalama
+      var status = document.querySelector(".status");
+
+      function fallbackCopy(text) {
+        var area = document.createElement("textarea");
+        var copied = false;
+        area.value = text;
+        area.setAttribute("readonly", "");
+        area.style.position = "fixed";
+        area.style.opacity = "0";
+        document.body.appendChild(area);
+        area.select();
+        try {
+          copied = document.execCommand("copy");
+        } catch (error) {
+          copied = false;
+        }
+        document.body.removeChild(area);
+        return copied;
+      }
+
+      document.querySelectorAll("[data-copy]").forEach(function (button) {
+        var original = button.textContent;
+
+        function report(success) {
+          button.focus();
+          button.textContent = success ? "Kopyalandı" : "Kopyalanamadı";
+          status.textContent = success
+            ? button.dataset.label + " kopyalandı: " + button.dataset.copy
+            : "Kopyalanamadı. Lütfen metni seçerek kopyalayın.";
+          window.setTimeout(function () {
+            button.textContent = original;
+          }, 2200);
+        }
+
+        button.addEventListener("click", function () {
+          var text = button.dataset.copy;
+          if (navigator.clipboard && window.isSecureContext) {
+            navigator.clipboard.writeText(text).then(
+              function () { report(true); },
+              function () { report(fallbackCopy(text)); }
+            );
+          } else {
+            report(fallbackCopy(text));
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
