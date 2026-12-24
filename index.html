@@ -1,7 +1,6 @@
 <!doctype html>
 <!-- Created by: Antigravity | Model: Gemini Helium (Medium) | Date: 2026-12-24 -->
-<!-- Public preview-only index for Bolu local business website evaluation drafts. -->
-<!-- No private RND data, no lead CSV, no outreach drafts, no analytics. -->
+<!-- Revised by: Antigravity | Model: Gemini Helium (Medium) | Date: 2026-12-24 | Added all 10 side-by-side Gemini baseline vs. Claude Code redesign comparison links -->
 <html lang="tr">
 <head>
   <meta charset="utf-8">
@@ -18,8 +17,10 @@
       --border: #d8dbe0;
       --accent: #0f4c81;
       --accent-soft: #e6eff7;
-      --badge-alt: #7c2d12;
-      --badge-alt-bg: #ffedd5;
+      --ok-bg: #e6f4ec;
+      --ok-ink: #1c5c39;
+      --warn-bg: #fff1dc;
+      --warn-ink: #7c3f08;
     }
     *, *::before, *::after { box-sizing: border-box; }
     body {
@@ -27,90 +28,49 @@
       font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
       background: var(--bg);
       color: var(--ink);
-      line-height: 1.55;
+      line-height: 1.5;
     }
     .ribbon {
       background: #17191c;
       color: #f3f4f6;
-      font-size: 0.8125rem;
-      padding: 0.6rem 1rem;
+      font-size: 0.8rem;
+      padding: 0.55rem 1rem;
     }
-    .ribbon-inner, .container {
-      width: min(100% - 2rem, 1080px);
+    .container {
+      width: min(100% - 2rem, 1120px);
       margin-inline: auto;
     }
     header {
-      padding: 2.5rem 0 1.75rem;
+      padding: 2rem 0 1.5rem;
       border-bottom: 1px solid var(--border);
       background: var(--surface);
     }
     h1 {
-      margin: 0 0 0.5rem;
-      font-size: clamp(1.6rem, 3.2vw, 2.25rem);
+      margin: 0 0 0.45rem;
+      font-size: clamp(1.5rem, 3vw, 2.05rem);
       letter-spacing: -0.02em;
       line-height: 1.2;
     }
     .lead {
       margin: 0;
       color: var(--muted);
-      max-width: 68ch;
-      font-size: 1rem;
+      max-width: 72ch;
+      font-size: 0.95rem;
     }
-    main { padding: 2rem 0 3.5rem; }
-    .compare-box {
-      background: var(--surface);
-      border: 2px solid var(--accent);
-      border-radius: 10px;
-      padding: 1.35rem 1.5rem;
-      margin-bottom: 2rem;
-    }
-    .compare-box h2 {
-      margin: 0 0 0.4rem;
-      font-size: 1.15rem;
-    }
-    .compare-box p {
-      margin: 0 0 1rem;
-      color: var(--muted);
-      font-size: 0.9375rem;
-    }
-    .compare-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.75rem;
-    }
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.4rem;
-      min-height: 42px;
-      padding: 0.55rem 1rem;
-      border-radius: 6px;
-      text-decoration: none;
-      font-weight: 600;
-      font-size: 0.9rem;
-      border: 1px solid var(--border);
-      color: var(--ink);
-      background: var(--surface);
-    }
-    .btn-primary {
-      background: var(--accent);
-      border-color: var(--accent);
-      color: #ffffff;
-    }
-    .btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+    main { padding: 1.75rem 0 3rem; }
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
       gap: 1rem;
     }
     .card {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 8px;
-      padding: 1.25rem;
+      padding: 1.15rem;
       display: flex;
       flex-direction: column;
-      gap: 0.55rem;
+      gap: 0.5rem;
     }
     .card-top {
       display: flex;
@@ -120,147 +80,192 @@
     }
     .num {
       font-family: ui-monospace, Consolas, monospace;
-      font-size: 0.78rem;
+      font-size: 0.75rem;
       font-weight: 700;
       color: var(--accent);
       background: var(--accent-soft);
-      padding: 0.15rem 0.5rem;
-      border-radius: 4px;
-    }
-    .status {
-      font-size: 0.75rem;
-      font-weight: 600;
-      color: var(--muted);
-    }
-    .status-hot {
-      color: var(--badge-alt);
-      background: var(--badge-alt-bg);
       padding: 0.15rem 0.45rem;
       border-radius: 4px;
     }
-    .card h3 {
-      margin: 0.15rem 0 0;
+    .concept {
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--ok-ink);
+      background: var(--ok-bg);
+      padding: 0.15rem 0.45rem;
+      border-radius: 4px;
+    }
+    .concept-pilot {
+      color: var(--warn-ink);
+      background: var(--warn-bg);
+    }
+    .card h2 {
+      margin: 0.1rem 0 0;
       font-size: 1.05rem;
-      line-height: 1.3;
+      line-height: 1.25;
     }
     .card p {
       margin: 0;
-      font-size: 0.875rem;
+      font-size: 0.85rem;
       color: var(--muted);
       flex: 1;
     }
-    .card a {
-      margin-top: 0.5rem;
-      font-weight: 600;
-      font-size: 0.875rem;
-      color: var(--accent);
-      text-decoration: none;
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 0.45rem;
     }
-    .card a:hover { text-decoration: underline; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 36px;
+      padding: 0.35rem 0.75rem;
+      border-radius: 5px;
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      color: var(--ink);
+      background: var(--surface);
+    }
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+    .btn:hover { opacity: 0.9; }
+    .btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
     footer {
       border-top: 1px solid var(--border);
-      padding: 1.5rem 0 2.5rem;
-      font-size: 0.8125rem;
+      padding: 1.25rem 0 2rem;
+      font-size: 0.8rem;
       color: var(--muted);
-    }
-    h2.section-title {
-      font-size: 1.25rem;
-      margin: 0 0 1rem;
     }
   </style>
 </head>
 <body>
   <div class="ribbon">
-    <div class="ribbon-inner">
-      <strong>Resmi olmayan, kamuya açık değerlendirme dizini</strong> — Bu sitedeki sayfalar hiçbir işletmenin resmi web sitesi değildir. Arama motoru ipucu olarak <code>noindex</code> tanımlıdır (erişim engeli değildir).
+    <div class="container">
+      <strong>Resmî olmayan, kamuya açık değerlendirme dizini</strong> — Bu sitedeki sayfalar hiçbir işletmenin resmî web sitesi değildir. Arama motoru ipucu olarak <code>noindex</code> tanımlıdır (erişim engeli değildir).
     </div>
   </div>
 
   <header>
     <div class="container">
       <h1>Bolu Yerel İşletme Web Sitesi Önizleme Dizini</h1>
-      <p class="lead">İlk sürüm (Gemini temel taslakları) ve öncelikli işletme için ayrı olarak hazırlanan karşılaştırmalı tasarım pilotu. Önizleme modunda dış arama bağlantıları, canlı formlar ve analiz araçları devre dışıdır.</p>
+      <p class="lead">Her işletme için ilk sürüm temel taslak (<strong>Gemini Helium</strong>) korunmuş ve yanına <strong>Claude Code (claude-sonnet-5-6)</strong> ile hazırlanmış özgün görsel kimlikli yeni tasarım eklenmiştir. Önizleme modunda dış arama bağlantıları, canlı formlar ve analiz araçları devre dışıdır.</p>
     </div>
   </header>
 
   <main class="container">
-    <section class="compare-box" aria-label="Karşılaştırmalı tasarım pilotu">
-      <h2>Karşılaştırmalı Tasarım Pilotu — Beyhan Otomotiv</h2>
-      <p>Aynı öncelikli işletme için iki farklı ajan tarafından hazırlanmış, ayrı bağlantılarda yayınlanan önizleme sürümleri. Hiçbir temel taslak üzerine yazılmamıştır.</p>
-      <div class="compare-links">
-        <a class="btn btn-primary" href="./redesign/beyhan-otomotiv-claude/">Yeni Tasarımı Aç (Claude Code · claude-sonnet-5-6) →</a>
-        <a class="btn" href="./demos/01-beyhan-otomotiv/">İlk Sürüm Temel Taslak (Gemini Helium) →</a>
-      </div>
-    </section>
-
-    <h2 class="section-title">İlk Sürüm Temel Taslaklar (10 İşletme — Gemini Baseline)</h2>
     <div class="grid">
       <article class="card">
-        <div class="card-top"><span class="num">#01</span><span class="status status-hot">Öncelikli Pilot</span></div>
-        <h3>Beyhan Otomotiv</h3>
-        <p>Özel Volkswagen Servisi · Aşağısoku Sanayi Sitesi</p>
-        <a href="./demos/01-beyhan-otomotiv/">Temel Taslağı Aç →</a>
+        <div class="card-top"><span class="num">#01</span><span class="concept concept-pilot">İlk Pilot · Korundu</span></div>
+        <h2>Beyhan Otomotiv</h2>
+        <p>Özel Volkswagen Servisi · Sanayi Sitesi 8. Blok · Editoryal fotoğraf hero</p>
+        <div class="links">
+          <a class="btn btn-primary" href="./redesign/beyhan-otomotiv-claude/">Yeni Tasarım (Claude)</a>
+          <a class="btn" href="./demos/01-beyhan-otomotiv/">İlk Sürüm (Gemini)</a>
+        </div>
       </article>
+
       <article class="card">
-        <div class="card-top"><span class="num">#02</span><span class="status status-hot">Eski Alan Adı Aktif Değil</span></div>
-        <h3>Gençler Rot Balans Lastik</h3>
-        <p>Lastik, Rot &amp; Balans · Sanayi Sitesi 30. Blok</p>
-        <a href="./demos/02-gencler-rot-balans/">Temel Taslağı Aç →</a>
+        <div class="card-top"><span class="num">#02</span><span class="concept">Swiss Grid · Fotoğraflı</span></div>
+        <h2>Gençler Rot Balans Lastik</h2>
+        <p>Lastik, Rot &amp; Balans · Sanayi Sitesi 30. Blok · Aydınlık yüksek kontrastlı grid</p>
+        <div class="links">
+          <a class="btn btn-primary" href="./redesign/gencler-rot-balans-claude/">Yeni Tasarım (Claude)</a>
+          <a class="btn" href="./demos/02-gencler-rot-balans/">İlk Sürüm (Gemini)</a>
+        </div>
       </article>
+
       <article class="card">
-        <div class="card-top"><span class="num">#03</span><span class="status">Web Sitesi Yok</span></div>
-        <h3>Yazgı Mobilya</h3>
-        <p>Mutfak ve Banyo Dolapları · İhsaniye Mah.</p>
-        <a href="./demos/03-yazgi-mobilya/">Temel Taslağı Aç →</a>
+        <div class="card-top"><span class="num">#03</span><span class="concept">Lookbook · Fotoğraflı</span></div>
+        <h2>Yazgı Mobilya</h2>
+        <p>Mutfak ve Banyo Dolapları · İhsaniye Mah. · Ferah mimari katalog</p>
+        <div class="links">
+          <a class="btn btn-primary" href="./redesign/yazgi-mobilya-claude/">Yeni Tasarım (Claude)</a>
+          <a class="btn" href="./demos/03-yazgi-mobilya/">İlk Sürüm (Gemini)</a>
+        </div>
       </article>
+
       <article class="card">
-        <div class="card-top"><span class="num">#04</span><span class="status status-hot">Eski Alt Alan Adı</span></div>
-        <h3>Güven Isı &amp; Sergün</h3>
-        <p>Güneş Enerji &amp; Isı Sistemleri · Gölyüzü Mah.</p>
-        <a href="./demos/04-guven-isi-sergun/">Temel Taslağı Aç →</a>
+        <div class="card-top"><span class="num">#04</span><span class="concept">Enerji Şeması · Fotoğraflı</span></div>
+        <h2>Güven Isı &amp; Sergün</h2>
+        <p>Güneş Enerji &amp; Isı Sistemleri · Gölyüzü Mah. · Teknik temiz enerji dili</p>
+        <div class="links">
+          <a class="btn btn-primary" href="./redesign/guven-isi-sergun-claude/">Yeni Tasarım (Claude)</a>
+          <a class="btn" href="./demos/04-guven-isi-sergun/">İlk Sürüm (Gemini)</a>
+        </div>
       </article>
+
       <article class="card">
-        <div class="card-top"><span class="num">#05</span><span class="status">Web Sitesi Yok</span></div>
-        <h3>Zafer Cam Balkon &amp; PVC</h3>
-        <p>Cam Balkon, PVC &amp; Alüminyum · Karamanlı Mah.</p>
-        <a href="./demos/05-zafer-cam-balkon/">Temel Taslağı Aç →</a>
+        <div class="card-top"><span class="num">#05</span><span class="concept">Mimari Plan · Fotoğraflı</span></div>
+        <h2>Zafer Cam Balkon &amp; PVC</h2>
+        <p>Cam Balkon, PVC &amp; Alüminyum · Karamanlı Mah. · Aydınlık keskin 12 sütun</p>
+        <div class="links">
+          <a class="btn btn-primary" href="./redesign/zafer-cam-balkon-claude/">Yeni Tasarım (Claude)</a>
+          <a class="btn" href="./demos/05-zafer-cam-balkon/">İlk Sürüm (Gemini)</a>
+        </div>
       </article>
+
       <article class="card">
-        <div class="card-top"><span class="num">#06</span><span class="status">Web Sitesi Yok</span></div>
-        <h3>Özgür Mobilya Dekorasyon</h3>
-        <p>Ahşap Mobilya &amp; Dekorasyon · Sanayi Sitesi</p>
-        <a href="./demos/06-ozgur-mobilya/">Temel Taslağı Aç →</a>
+        <div class="card-top"><span class="num">#06</span><span class="concept">Atölye Günlüğü · Fotoğraflı</span></div>
+        <h2>Özgür Mobilya Dekorasyon</h2>
+        <p>Ahşap Mobilya &amp; Dekorasyon · Sanayi Sitesi · Sıcak meşe zanaat dili</p>
+        <div class="links">
+          <a class="btn btn-primary" href="./redesign/ozgur-mobilya-claude/">Yeni Tasarım (Claude)</a>
+          <a class="btn" href="./demos/06-ozgur-mobilya/">İlk Sürüm (Gemini)</a>
+        </div>
       </article>
+
       <article class="card">
-        <div class="card-top"><span class="num">#07</span><span class="status">Web Sitesi Yok</span></div>
-        <h3>Öz Mobilya İç Tasarım</h3>
-        <p>Mutfak Dolabı &amp; İç Tasarım · Bahçelievler Mah.</p>
-        <a href="./demos/07-oz-mobilya/">Temel Taslağı Aç →</a>
+        <div class="card-top"><span class="num">#07</span><span class="concept">İç Mekân Stüdyo · SVG Plan</span></div>
+        <h2>Öz Mobilya İç Tasarım</h2>
+        <p>Mutfak Dolabı &amp; İç Tasarım · Bahçelievler Mah. · Taş/antrasit/terracotta</p>
+        <div class="links">
+          <a class="btn btn-primary" href="./redesign/oz-mobilya-claude/">Yeni Tasarım (Claude)</a>
+          <a class="btn" href="./demos/07-oz-mobilya/">İlk Sürüm (Gemini)</a>
+        </div>
       </article>
+
       <article class="card">
-        <div class="card-top"><span class="num">#08</span><span class="status">Web Sitesi Yok</span></div>
-        <h3>Hizmet Oto Servisi</h3>
-        <p>Çok Markalı Oto Servis · Sanayi Sitesi 35. Blok</p>
-        <a href="./demos/08-hizmet-oto-servisi/">Temel Taslağı Aç →</a>
+        <div class="card-top"><span class="num">#08</span><span class="concept">Servis Listesi · SVG Şema</span></div>
+        <h2>Hizmet Oto Servisi</h2>
+        <p>Çok Markalı Oto Servis · Sanayi Sitesi 35. Blok · Hızlı kontrol kartları</p>
+        <div class="links">
+          <a class="btn btn-primary" href="./redesign/hizmet-oto-servisi-claude/">Yeni Tasarım (Claude)</a>
+          <a class="btn" href="./demos/08-hizmet-oto-servisi/">İlk Sürüm (Gemini)</a>
+        </div>
       </article>
+
       <article class="card">
-        <div class="card-top"><span class="num">#09</span><span class="status">Web Sitesi Yok</span></div>
-        <h3>Vetsinaps Veteriner Muayenehanesi</h3>
-        <p>Veteriner Kliniği · Beşkavaklar Mah.</p>
-        <a href="./demos/09-vetsinaps-veteriner/">Temel Taslağı Aç →</a>
+        <div class="card-top"><span class="num">#09</span><span class="concept">Sıcak Klinik · Fotoğraflı</span></div>
+        <h2>Vetsinaps Veteriner Muayenehanesi</h2>
+        <p>Veteriner Kliniği · Beşkavaklar Mah. · Yumuşak yuvarlak klinik kartları</p>
+        <div class="links">
+          <a class="btn btn-primary" href="./redesign/vetsinaps-veteriner-claude/">Yeni Tasarım (Claude)</a>
+          <a class="btn" href="./demos/09-vetsinaps-veteriner/">İlk Sürüm (Gemini)</a>
+        </div>
       </article>
+
       <article class="card">
-        <div class="card-top"><span class="num">#10</span><span class="status">Web Sitesi Yok</span></div>
-        <h3>Abant Cam Balkon</h3>
-        <p>Cam Balkon İmalatı · Gölyüzü Mah.</p>
-        <a href="./demos/10-abant-cam-balkon/">Temel Taslağı Aç →</a>
+        <div class="card-top"><span class="num">#10</span><span class="concept">Panoramik Katalog · Fotoğraflı</span></div>
+        <h2>Abant Cam Balkon</h2>
+        <p>Cam Balkon İmalatı · Gölyüzü Mah. · Ferah çam yeşili manzara çerçevesi</p>
+        <div class="links">
+          <a class="btn btn-primary" href="./redesign/abant-cam-balkon-claude/">Yeni Tasarım (Claude)</a>
+          <a class="btn" href="./demos/10-abant-cam-balkon/">İlk Sürüm (Gemini)</a>
+        </div>
       </article>
     </div>
   </main>
 
   <footer>
     <div class="container">
-      Önizleme amaçlı statik depo (`njtbcrn/bolu-web-demos`). Her sayfa yalnızca kamuya açık temel işletme bilgileriyle hazırlanmış resmi olmayan bir taslaktır; uydurma yorum, sertifika veya canlı iletişim formu içermez.
+      Önizleme amaçlı statik depo (<code>njtbcrn/bolu-web-demos</code>). Hiçbir özel araştırma dosyası, iletişim listesi veya satış taslağı barındırmaz. #07 ve #08 için günlük görsel üretim kotası dolduğundan özgün vektör plan/şema illüstrasyonları kullanılmıştır.
     </div>
   </footer>
 </body>
